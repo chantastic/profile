@@ -1,11 +1,5 @@
-# Claude Code local settings
-.claude/
-
 # macOS
 .DS_Store
 
 # Logs
 *.log
-
-# Session files
-cc-session-*.txt
