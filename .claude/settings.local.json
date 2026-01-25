@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:chan.dev)",
+      "WebFetch(domain:reactpodcast.com)",
+      "WebFetch(domain:reactpatterns.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:kentcdodds.com)",
+      "WebFetch(domain:workos.com)",
+      "WebFetch(domain:www.youtube.com)",
+      "WebFetch(domain:www.bikeshed.fm)",
+      "WebFetch(domain:www.listennotes.com)",
+      "WebFetch(domain:bikeshed.thoughtbot.com)",
+      "WebFetch(domain:medium.com)",
+      "WebFetch(domain:www.linkedin.com)",
+      "WebFetch(domain:dev.to)",
+      "Bash(ls:*)"
+    ]
+  }
+}
