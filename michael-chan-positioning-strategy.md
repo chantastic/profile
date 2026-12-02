@@ -709,7 +709,7 @@ Maintain this at all costs. Every piece of content should pass the test:
 - [chan.dev/talks](https://chan.dev/talks) - Speaking history
 - [reactpatterns.com](https://reactpatterns.com) - React patterns resource
 - [Michael Chan LinkedIn](https://www.linkedin.com/in/chantastic/)
-- [React Podcast](https://reactpodcast.com)
+- [React Podcast](https://chantastic.fm)
 
 **WorkOS Resources**:
 - [WorkOS](https://workos.com) - Company site
